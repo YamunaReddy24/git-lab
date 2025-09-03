@@ -1,2 +1,3 @@
 this is my first git lab.
 gitr is a version control system.
+i am learning git basics.
